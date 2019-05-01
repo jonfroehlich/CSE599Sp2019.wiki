@@ -134,6 +134,8 @@ Uninstalling tornado-6.0.2:
 Proceed (y/n)? y
   Successfully uninstalled tornado-6.0.2
 ```
+
+```
 (base) D:\Git\CSE599Sp2019\Assignments\A3-OfflineGestureRecognizer\GestureRecognizer>pip install tornado==5.1.1
 Collecting tornado==5.1.1
   Downloading https://files.pythonhosted.org/packages/ab/0e/8ec7ed219cb35fffe2f2cddbfa02b47ba5d23dd9026a41b3f2bdd63cdec3/tornado-5.1.1-cp36-cp36m-win_amd64.whl (455kB)
