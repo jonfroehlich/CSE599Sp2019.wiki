@@ -1,5 +1,34 @@
 Welcome to the CSE599Sp2019 wiki!
 
+# Preparing Git Repo for Binder
+I followed the directions [here](https://github.com/binder-examples/conda) to export my `environment.yml`:
+
+```
+source activate example-environment
+conda env export --no-builds -f environment.yml
+```
+
+I then added the `environment.yml` file to the root of the CSE599 repo. When I tried this on mybinder.org, the Docker environment failed to build with:
+
+```
+Solving environment: ...working... failed
+
+ResolvePackageNotFound:
+  - wincertstore=0.2
+  - icc_rt=2017.0.4
+  - menuinst=1.4.11
+  - win_unicode_console=0.5
+  - pywinpty=0.5
+  - win_inet_pton=1.1.0
+  - winpty=0.4.3
+  - comtypes=1.1.4
+  - vc=14.1
+  - xlwings=0.11.5
+  - vs2015_runtime=14.15.26706
+  - pywin32=222
+```
+So, I manually opened `environment.yml` and removed those dependencies. Note: a careful reading of [the instructions](https://github.com/binder-examples/conda) also suggests to remove OS-related packages.
+
 # Upgrading Jupyter Notebook Problems
 I had an old version of Jupyter Notebook installed. I experienced three problems upgrading
 
