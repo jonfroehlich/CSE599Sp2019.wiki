@@ -169,5 +169,6 @@ Proceed (y/n)? y
 Collecting tornado==5.1.1
   Downloading https://files.pythonhosted.org/packages/ab/0e/8ec7ed219cb35fffe2f2cddbfa02b47ba5d23dd9026a41b3f2bdd63cdec3/tornado-5.1.1-cp36-cp36m-win_amd64.whl (455kB)
 ```
-
+# Ideas for Future Incarnations
+- Record 7-10 sounds (5 samples each) and classify those sounds using techniques learned in class. Extends gesture rec assignments (but is less visual because higher sampling rate so harder to plot, etc.)
 
